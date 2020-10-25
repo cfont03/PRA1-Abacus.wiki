@@ -1,8 +1,11 @@
 Aquest repositori ha estat desenvolupat pels estudiants Jordi Dil Giró i Carlota Font Castell.
 
 El repositori consisteix dels següents fitxers:
-- # Abacus_preliminari.py
-- # Readme.md
-- # 
-- ## Wiki: 
+- **Readme.md**:
+- **Robots.txt**:
+- **Abacus_preliminar.py**:
+- **all_pages.csv**:
+
+I de les següents carpetes:
+- **Imatges**: 
 
