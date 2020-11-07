@@ -6,6 +6,7 @@ El repositori consisteix dels següents fitxers:
 - **DataSet.jpg**: Representació gràfica del dataset
 - **Abacus_Scraping.py**: Conté el codi en llenguatge Python per tal de dur a terme el Web Scraping. 
 - **Abacus_Books.csv**: Conté el resultat de dur a terme el Web Scraping
+- **respostes.pdf**: Es responen les preguntes plantejades per l'activitat de la pràctica.
 
 I de la següent carpeta:
 - **Imatges**: conté la descàrrega d'imatges després de realitzar Web Scraping.
